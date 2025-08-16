@@ -12,3 +12,10 @@ document.addEventListener("DOMContentLoaded", function () {
     
     });
 });
+const toggleBtn = document.getElementById("theme-toggle");
+  const themeIcon = document.getElementById("theme-icon");
+
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+  });
